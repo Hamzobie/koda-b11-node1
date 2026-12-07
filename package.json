@@ -1,0 +1,16 @@
+{
+  "name": "node1",
+  "version": "1.0.0",
+  "description": "koda-b11-node1 membuat 15 file mp3",
+  "keywords": [
+    "koda",
+    "node"
+  ],
+  "license": "ISC",
+  "author": "Hamdani Zulva",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
