@@ -14,7 +14,8 @@ export default defineConfig([
       "no-self-assign" : "warn",
       "curly" : "warn",
       "func-style" : "warn",
-      "max-len": ["error",{"code":100}]
+      "max-len": ["error",{"code":100}],
+      "no-regex-spaces" : "error"
     } 
   },
 ]);
